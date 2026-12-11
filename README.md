@@ -1,1 +1,1 @@
-Git Practice Notes
+Practice with git init, add, commit
