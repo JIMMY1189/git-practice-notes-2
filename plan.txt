@@ -1,1 +1,1 @@
-echo "Day 1: Git basics"
+echo "I change plan.txt script"
